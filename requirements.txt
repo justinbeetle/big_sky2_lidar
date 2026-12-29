@@ -1,4 +1,8 @@
 geotiff
 imagecodecs
 laspy[lazrs]
+scipy
+# Pin to tifffile 2025.5.10 due to https://github.com/KipCrossing/geotiff/issues/76
+tifffile==2025.5.10
+trimesh
 utm
